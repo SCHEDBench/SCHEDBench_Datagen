@@ -1,0 +1,15 @@
+In this scheduling problem, each named item consists of a sequence of numbered steps that must be performed in the exact order given.
+Each step requires a specific named location and takes a fixed amount of time.
+
+Your task is to produce a feasible schedule that satisfies all constraints and minimizes the total completion time (makespan).
+
+Rules:
+
+- Steps within the same item must follow their given order.
+- Step k+1 for an item cannot start until step k has completed.
+- A location can process at most one step at any given time.
+- Steps cannot be interrupted once they start and must run to completion (non-preemptive).
+
+Where:
+- Start times are non-negative integers.
+

@@ -1,0 +1,27 @@
+You are given a workforce scheduling problem.
+
+A fixed set of employees must be assigned to shift types over a planning horizon. Each employee works under a named contract, may hold one or more qualifications, and may have personal requests. The schedule must satisfy all hard constraints and minimize the total weighted penalty from soft constraint violations.
+
+CONSTRAINTS:
+
+An employee may be assigned to at most one shift per day.
+Coverage constraints specify required staffing levels by day-of-week or by specific date, and may also depend on shift type and qualification. All demanded shifts must be assigned.
+In the official INRC2010 competition formulation, contract constraints are weighted soft constraints and may include:
+   - minimum and maximum total assignments
+   - minimum and maximum consecutive working days
+   - minimum and maximum consecutive days off
+   - limits on working weekends in any four-week period
+   - complete weekend rules
+   - identical shift type rules during weekends
+   - no night shift before a free weekend
+   - two free days after night shifts
+   - alternative skill category handling
+
+Unwanted patterns define penalized sequences of shifts and rest days.
+Personal requests may include day off, day on, shift off, and shift on requests. Violating a soft request incurs its penalty weight.
+
+The Objective is to satisfy all hard constraints and minimize the total weighted penalty from all soft constraint violations.
+
+Rules:
+- Output only assigned shifts. Do not output days off.
+- Do not output competitor names.

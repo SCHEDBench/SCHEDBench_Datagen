@@ -1,0 +1,62 @@
+# Default dataset sizes for quick testing
+# Format: domain/subdomain: limit_per_subset
+# When no --domain specified, these defaults are used
+
+# When true, Step 1 skips source instances listed in `missing_bks_file`.
+# This is intended for BKS-backed dataset builds.
+use_bks_mode: true
+missing_bks_file: config/missing_bks.json
+shuffle: true
+
+# Axis toggles for the unified translator path.
+#   theming: true       → themed entity names + theme-derived labels
+#           false      → plain naming ("Activity 1", "Resource 1", etc.)
+#   paraphrasing: true  → pick sentence variants from structs.json
+#                false  → use canonical wording only (structs options[0])
+# When both are false, the unified translator emits canonical plain prose
+# (the v1 wording) for every domain.
+theming: true
+paraphrasing: true
+
+# Global seed used by every stochastic operation in the pipeline
+# (step3 sample_random, per-instance translator shuffles, etc.).
+seed: 42
+
+# Per-axis re-keying seeds for translator output. Each seed is an integer that
+# gets prefixed into the deterministic hash for the corresponding axis.
+# A value of 0 means "use the legacy default" (bit-identical to current output).
+# Any non-zero integer rotates the assignment for that axis only.
+#
+#   paraphrase_seed   — sentence template variant (from structs.json)
+#   theme_seed        — theme key + themed name pool (from world_themes.json)
+#   shuffle_seed      — constraint-line shuffle order (when shuffle: true)
+paraphrase_seed: 0
+theme_seed: 0
+shuffle_seed: 0
+
+
+defaults:
+  itc:
+    limit: 10000
+
+  jssp:
+    limit: 1000
+
+  rcpsp:
+    singlemode:
+      j30: 100
+      j60: 100
+      j90: 100
+      j120: 100
+    multimode:
+      j10: 100
+      j20: 100
+      j30: 100
+
+  inrc:
+    sprint: 1000
+    medium: 1000
+    long: 1000
+
+  nsplib:
+    n25: 80

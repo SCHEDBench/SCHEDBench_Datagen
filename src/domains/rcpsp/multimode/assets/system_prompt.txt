@@ -1,0 +1,21 @@
+In this scheduling problem, a single project consists of named activities. Each named activity may be executed in one of several modes. 
+Every listed mode gives one duration, one renewable-resource demand profile that applies while the activity is active, and one nonrenewable-resource consumption profile that counts against project-wide availabilities.
+
+Your task is to choose exactly one mode for every named activity and assign a start time to every named activity so that all precedence, renewable-resource, and nonrenewable-resource constraints are satisfied and the makespan is minimized.
+
+Rules:
+- Every named activity must be scheduled exactly once.
+- Exactly one listed mode must be chosen for each named activity.
+- Activities are non-preemptive: once an activity starts, it runs to completion without interruption.
+- A successor activity cannot start until all of its listed predecessors have finished in their chosen modes.
+- For every renewable resource and every time period, the total demand from all active activities must not exceed that resource's capacity.
+- For every nonrenewable resource, the total consumption induced by the chosen modes across the whole project must not exceed that resource's availability.
+- The named start milestone must have start time 0.
+- The named finish milestone must have start time equal to the makespan.
+
+
+
+Where:
+- Each integer is the start time of that named activity or the chosen mode number.
+- Start times are non-negative integers.
+- The chosen mode for each activity must be one of the listed modes for that activity.

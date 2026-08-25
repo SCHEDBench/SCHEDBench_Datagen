@@ -1,0 +1,96 @@
+{
+  "seed_words": [
+    "film"
+  ],
+  "direct_verb_banks": {
+    "assignment": [
+      "is assigned to",
+      "is scheduled in",
+      "is placed in",
+      "is allocated to",
+      "is set in",
+      "is booked into",
+      "is arranged in",
+      "is slotted into"
+    ],
+    "prohibition": [
+      "cannot use",
+      "is not allowed in",
+      "must stay out of",
+      "is blocked from",
+      "cannot be scheduled in",
+      "has to avoid",
+      "is unavailable for",
+      "is ruled out from"
+    ],
+    "preference": [
+      "should ideally",
+      "is encouraged to",
+      "is better kept",
+      "is preferable to",
+      "should whenever possible",
+      "is best kept",
+      "is better off",
+      "would rather"
+    ],
+    "conflict": [
+      "cannot overlap with",
+      "must not coincide with",
+      "needs a separate slot from",
+      "cannot share a slot with",
+      "must stay apart from",
+      "cannot run simultaneously with",
+      "cannot be placed alongside",
+      "cannot be stacked with"
+    ]
+  },
+  "situation_templates": [
+    "There are {n_courses} {item_label_plural}, {n_rooms} {location_label_plural}, {n_days} days, {n_periods_per_day} periods per day, {n_curricula} {crew_label_plural}, and {n_unavailability} {unavail_phrase_plural}.",
+    "In this {theme} setting there are {n_courses} activities, {n_rooms} locations, {n_days} days, {n_periods_per_day} periods per day, {n_curricula} crews, and {n_unavailability} blocked activity windows.",
+    "This {theme} timetabling instance has {n_courses} courses, {n_rooms} rooms, runs over {n_days} days with {n_periods_per_day} periods per day, organizes {n_curricula} curricula, and lists {n_unavailability} unavailability constraints.",
+    "The {theme} scenario covers {n_courses} courses, {n_rooms} rooms, {n_days} days, {n_periods_per_day} periods per day, {n_curricula} curricula, and {n_unavailability} blocked slots."
+  ],
+  "course_templates": [
+    "{item_label_singular_cap} {activity} is taught by {worker_label_singular} {worker}, requires {lectures_int} {session_label_plural}, must be spread across at least {day_phrase}, and has {students_int} {capacity_label_plural}.",
+    "{activity} is led by {worker}, requires {sessions}, must be spread across at least {day_phrase}, and has {capacity}.",
+    "{worker} leads {activity} — {sessions} needed, spanning at least {day_phrase}, for {capacity}.",
+    "{activity} ({capacity}) runs for {sessions} across at least {day_phrase} under {worker}.",
+    "Managed by {worker}, {activity} requires {sessions} over at least {day_phrase} and enrolls {capacity}.",
+    "{activity} calls for {sessions} on at least {day_phrase}; {capacity} involved, led by {worker}."
+  ],
+  "room_templates": [
+    "{location_label_singular_cap} {room} has a capacity of {capacity_int} {capacity_label_plural}.",
+    "{room} can accommodate up to {capacity}.",
+    "The venue {room} holds a maximum of {capacity}.",
+    "{room} seats {capacity}.",
+    "Maximum occupancy of {room} is {capacity}."
+  ],
+  "curriculum_single_templates": [
+    "{crew_label_singular_cap} {crew} contains 1 {item_label_singular_lower}: {course_first}.",
+    "{crew} contains 1 activity: {course_first}.",
+    "Curriculum {crew} has only one course, {course_first}.",
+    "{crew} groups a single activity: {course_first}."
+  ],
+  "curriculum_pair_templates": [
+    "{crew_label_singular_cap} {crew} contains 2 {item_label_plural}: {course_first} and {course_second}. These two {item_label_plural} may not be scheduled at the same day and period.",
+    "{crew} contains 2 activities: {course_first} and {course_second}. These two activities may not be scheduled at the same day and period.",
+    "{crew} pairs {course_first} with {course_second}; the two cannot share a time slot.",
+    "The two activities of {crew} — {course_first} and {course_second} — must be scheduled at distinct times."
+  ],
+  "curriculum_multi_templates": [
+    "{crew_label_singular_cap} {crew} contains {n} {item_label_plural}: {course_list_joined}. No two of these {item_label_plural} may be scheduled at the same day and period.",
+    "{crew} contains {n} activities: {course_list_joined}. No two of these activities may be scheduled at the same day and period.",
+    "All {n} activities in {crew} — {course_list_joined} — must be assigned to distinct time slots.",
+    "The following activities belong to {crew} and cannot overlap in the timetable: {course_list_joined}.",
+    "{crew} groups {course_list_joined} together; none may share a time slot.",
+    "Timetabling conflict exists across {crew}: {course_list_joined} must each occupy a different slot."
+  ],
+  "unavailability_templates": [
+    "{item_label_singular_cap} {activity} cannot be scheduled on Day {day}, Period {period}.",
+    "{activity} cannot be scheduled on Day {day}, Period {period}.",
+    "Day {day}, Period {period} is blocked for {activity}.",
+    "{activity} is unavailable on Day {day} during Period {period}.",
+    "The slot (Day {day}, Period {period}) cannot be used for {activity}.",
+    "Do not assign {activity} to Day {day}, Period {period}."
+  ]
+}

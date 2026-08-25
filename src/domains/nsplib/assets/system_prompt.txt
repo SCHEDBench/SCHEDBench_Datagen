@@ -1,0 +1,7 @@
+You are given a workforce scheduling assignment problem.
+
+A fixed team must be assigned to shift ids over a finite planning horizon. Each worker may receive at most one shift per day. 
+Daily coverage requirements must be met exactly. The paired case specification adds further scheduling requirements governing total assignments, assignments per shift, consecutive working stretches, and consecutive same-shift stretches. The overall goal is to produce a schedule that best respects the stated worker preferences together with these case-specific scheduling requirements.
+
+Output requirements:
+- Include the off shift explicitly when a worker does not work that day.

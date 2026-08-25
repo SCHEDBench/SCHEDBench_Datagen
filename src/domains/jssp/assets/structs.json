@@ -1,0 +1,32 @@
+{
+  "situation": {
+    "intro": [
+      "There are {n_jobs} {item_label_plural} and {n_machines} {location_label_plural}.",
+      "This {theme} instance has {n_jobs} {item_label_plural} and {n_machines} {location_label_plural}.",
+      "In this {theme} setting, there are {n_jobs} {item_label_plural} and {n_machines} {location_label_plural}.",
+      "The {theme} instance lists {n_jobs} {item_label_plural} routed across {n_machines} {location_label_plural}.",
+      "Within this {theme}, {n_jobs} {item_label_plural} share {n_machines} {location_label_plural}.",
+      "Consider a {theme} with {n_jobs} {item_label_plural} and {n_machines} {location_label_plural}.",
+      "The {theme} describes {n_jobs} {item_label_plural} processed on {n_machines} {location_label_plural}."
+    ],
+    "closing": [
+      "Each {item_label_singular} has a sequence of operations that must be completed in order.",
+      "Each {item_label_singular} has an ordered step sequence. Each step names its required {location_label_singular} and duration.",
+      "Each {item_label_singular} follows a fixed step order. Every step specifies a required {location_label_singular} and a duration.",
+      "Every {item_label_singular} proceeds through an ordered list of operations whose {location_label_singular} and duration are stated below.",
+      "Each {item_label_singular} comprises a strict sequence of operations; each operation specifies a {location_label_singular} and a duration.",
+      "The operations of each {item_label_singular} must be executed in their given order on the listed {location_label_plural}.",
+      "Each {item_label_singular} has an ordered list of operations to perform; each lists a {location_label_singular} and a duration."
+    ]
+  },
+  "constraint": {
+    "per_op": [
+      "{job_name} operation {operation_id} must run on {machine_name_mid} for {duration_text}.",
+      "Operation {operation_id} of {item_label_singular} {job_id} runs on {location_label_singular} {machine_id} for {duration_int} time units.",
+      "{item_label_singular_capital} {job_id}'s operation {operation_id} must execute on {location_label_singular} {machine_id} for {duration_int} time units.",
+      "For {item_label_singular} {job_id}, operation {operation_id} occupies {location_label_singular} {machine_id} for {duration_int} time units.",
+      "Operation {operation_id} of job {job_id} requires machine {machine_id} for {duration_int} time units.",
+      "Job {job_id} operation {operation_id} occupies machine {machine_id} for a duration of {duration_int} time units."
+    ]
+  }
+}

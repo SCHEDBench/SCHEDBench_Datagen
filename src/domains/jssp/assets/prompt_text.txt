@@ -1,0 +1,13 @@
+Response Format:
+<ItemName> step 1: start=<integer>
+<ItemName> step 2: start=<integer>
+...
+
+Example: "Shipment Madison step 1: start=0"
+
+Rules:
+- Item names must match the names used in the instance text exactly.
+- Item names may contain spaces (e.g., "Shipment Madison"); reproduce them verbatim, including spacing and capitalization.
+- Step numbering is 1-based and matches the numbering used in the instance text.
+- Output one line per step and include every step exactly once.
+- Output schedule lines only; do not add a makespan line or any other text.

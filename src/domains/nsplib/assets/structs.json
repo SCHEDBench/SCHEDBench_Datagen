@@ -1,0 +1,126 @@
+{
+  "situation": {
+    "intro": [
+      "There is one {problem_label} from group {group_name} with {worker_count} {worker_label_plural}, {day_count} days, and {shift_count} {shift_label_plural}.",
+      "This {problem_label} comes from NSPLib group {group_name}, instance {instance_number}, in a {theme} setting.",
+      "Consider one {theme} task derived from NSPLib group {group_name}: it uses instance {instance_number}.",
+      "Here the data describe a {problem_label} for the {setting_label}, sourced from NSPLib group {group_name}, instance {instance_number}.",
+      "This instance is framed as a {theme} problem built from NSPLib group {group_name}, instance {instance_number}."
+    ],
+    "counts": [
+      "",
+      "The horizon covers {day_count_text}, and the team consists of {worker_count_text} across {shift_count_text}.",
+      "It spans {day_count_text}, with {worker_count_text} and {shift_count_text} available in the model.",
+      "Across the planning window there are {worker_count_text}, {day_count_text}, and {shift_count_text}.",
+      "The planning data specify {worker_count_text}, {day_count_text}, and {shift_count_text}."
+    ],
+    "case_reference": [
+      "It is paired with {case_label} {case_num}.",
+      "The applicable side constraints come from {case_label} {case_num}.",
+      "The {case_label} {case_num} supplies the companion constraint profile.",
+      "The instance uses {case_label} {case_num} as its paired rule set."
+    ],
+    "closing": [
+      "",
+      "The constraints below define shift identities, exact coverage targets, assignment costs, and case-specific workload rules.",
+      "What follows states the shift ids, required coverage, preference costs, and the bounds imported from the paired case file.",
+      "The remaining statements specify coverage requirements, worker-day costs, and the rule limits from the paired case specification.",
+      "Below, the instance details shift ids, day-by-day staffing targets, assignment costs, and the companion case constraints."
+    ]
+  },
+  "base": {
+    "nurse_count": [
+      "There are {worker_count} {worker_label_plural} in total.",
+      "The instance defines {worker_count} {worker_label_plural} in total.",
+      "A total of {worker_count} {worker_label_plural} participate in the schedule.",
+      "The model considers {worker_count} {worker_label_plural} altogether."
+    ],
+    "day_count": [
+      "The planning horizon covers {day_count} days.",
+      "The schedule spans {day_count} days.",
+      "Over the planning window, {day_count} days are scheduled.",
+      "The horizon length is {day_count} days."
+    ],
+    "shift_count": [
+      "There are {shift_count} {shift_label_plural} per day.",
+      "Each day comprises {shift_count} {shift_label_plural}.",
+      "The schedule uses {shift_count} {shift_label_plural} per day.",
+      "Every day has {shift_count} {shift_label_plural}."
+    ],
+    "one_shift_per_day": [
+      "Each {worker_label_singular} may be assigned to at most one {shift_label_singular} per day.",
+      "Each {worker_label_singular} may receive at most one shift assignment on any day.",
+      "No {worker_label_singular} can be assigned to more than one shift on the same day.",
+      "For every day, a {worker_label_singular} may hold at most one shift id.",
+      "A daily assignment for any {worker_label_singular} is limited to at most one shift."
+    ]
+  },
+  "shift_definition": {
+    "working": [
+      "{shift_reference} is one of the working shift ids in this instance.",
+      "The roster may use {shift_reference} as a working shift option.",
+      "{shift_reference} is a regular working shift id for this problem.",
+      "One available working shift id is {shift_reference}."
+    ],
+    "off": [
+      "{shift_reference} is the designated off-shift id.",
+      "The shift id {shift_id} represents the off-duty option, written here as {off_shift_label}.",
+      "The model uses {shift_reference} as the non-working shift id.",
+      "{shift_reference} is the shift id that indicates a worker is off duty."
+    ]
+  },
+  "coverage": {
+    "requirement": [
+      "On day {day}, exactly {required} {worker_label_singular}(s) are required for {shift_reference}.",
+      "On day {day}, exactly {required_worker_text} must cover {shift_reference}.",
+      "Day {day} requires exact {coverage_label} of {required_worker_text} on {shift_reference}.",
+      "For day {day}, the roster must place exactly {required_worker_text} on {shift_reference}.",
+      "The exact staffing target for {shift_reference} on day {day} is {required_worker_text}."
+    ]
+  },
+  "preference": {
+    "assignment_cost": [
+      "Assigning {worker_name} to {shift_reference} on day {day} has {preference_cost_label} {cost}.",
+      "If {worker_name} receives {shift_reference} on day {day}, the resulting {preference_cost_label} is {cost}.",
+      "The {preference_cost_label} for {worker_name} on day {day} with {shift_reference} equals {cost}.",
+      "{worker_name} assigned to {shift_reference} on day {day} contributes {cost} units of {preference_cost_label}."
+    ]
+  },
+  "case": {
+    "total_assignments": [
+      "Each {worker_label_singular} must be assigned to at least {min_total_assign} and at most {max_total_assign} non-free {shift_label_plural} over the planning horizon.",
+      "Across the horizon, each {worker_label_singular} must receive at least {min_total_assign} and at most {max_total_assign} non-off assignments.",
+      "The paired case rules bound every {worker_label_singular} between {min_total_assign} and {max_total_assign} working assignments over the full horizon.",
+      "For each {worker_label_singular}, the total number of non-off shifts must stay within [{min_total_assign}, {max_total_assign}].",
+      "Every {worker_label_singular} must finish with no fewer than {min_total_assign} and no more than {max_total_assign} working shifts."
+    ],
+    "consecutive_work": [
+      "Each {worker_label_singular} must work at least {min_consec_work} and at most {max_consec_work} consecutive working days whenever a working block occurs.",
+      "Whenever a working block occurs, its length for each {worker_label_singular} must be between {min_consec_work} and {max_consec_work} days.",
+      "Any consecutive run of working days for a {worker_label_singular} must have length at least {min_consec_work} and at most {max_consec_work}.",
+      "The paired case specification requires each working stretch to stay within {min_consec_work} to {max_consec_work} days for every {worker_label_singular}.",
+      "A {worker_label_singular}'s consecutive working block may not be shorter than {min_consec_work} days or longer than {max_consec_work} days."
+    ],
+    "shift_assignments": [
+      "For {shift_reference}, each {worker_label_singular} must be assigned to that {shift_label_singular} at least {min_assignments} and at most {max_assignments} times over the planning horizon.",
+      "For {shift_reference}, each {worker_label_singular} must be assigned to that shift at least {min_assignments} and at most {max_assignments} times.",
+      "The total number of assignments to {shift_reference} for any {worker_label_singular} must lie between {min_assignments} and {max_assignments}.",
+      "Each {worker_label_singular} must accumulate no fewer than {min_assignments} and no more than {max_assignments} uses of {shift_reference}.",
+      "Under the paired case rules, every {worker_label_singular} has assignment bounds [{min_assignments}, {max_assignments}] for {shift_reference}."
+    ],
+    "shift_consecutive": [
+      "For {shift_reference}, each consecutive block of assignments to that same {shift_label_singular} must have length at least {min_consec_same} and at most {max_consec_same}.",
+      "Any consecutive block of {shift_reference} assignments for a {worker_label_singular} must have length between {min_consec_same} and {max_consec_same}.",
+      "Runs of {shift_reference} for each {worker_label_singular} must be at least {min_consec_same} and at most {max_consec_same} assignments long.",
+      "The paired case specification bounds every consecutive {shift_reference} stretch to the interval [{min_consec_same}, {max_consec_same}] for each {worker_label_singular}.",
+      "For {shift_reference}, a {worker_label_singular}'s same-shift streak may not be shorter than {min_consec_same} or longer than {max_consec_same}."
+    ],
+    "dimensions": [
+      "The case-specific constraint file is defined for {day_count} days and {shift_count} {shift_label_plural}.",
+      "The {case_label} {case_num} is defined for {day_count} days and {shift_count} shifts.",
+      "The companion {case_label} {case_num} uses the same dimensions: {day_count} days and {shift_count} shifts.",
+      "The paired {case_label} {case_num} is parameterized for {day_count} days across {shift_count} shifts.",
+      "Dimensionally, {case_label} {case_num} matches a horizon of {day_count} days and {shift_count} shifts."
+    ]
+  }
+}

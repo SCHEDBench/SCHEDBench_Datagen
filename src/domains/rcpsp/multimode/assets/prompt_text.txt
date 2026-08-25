@@ -1,0 +1,14 @@
+Response Format:
+<ActivityName>: start=<integer>, mode=<integer>
+<ActivityName>: start=<integer>, mode=<integer>
+...
+
+Example: "Methods Audit: start=11, mode=1"
+
+Rules:
+- Use the exact activity names from the instance description.
+- Include every activity exactly once, including the named start milestone and named finish milestone.
+- List the activities in the same order they are introduced in the mode-definition constraints.
+- Mode numbers are 1-based and must match a mode number listed for that activity (mode 1, mode 2, ...).
+- Field order is "start=<integer>, mode=<integer>" — do not flip them, do not omit the comma and space, do not add other key-value pairs.
+- Output schedule lines only; do not add a makespan line or any other text.

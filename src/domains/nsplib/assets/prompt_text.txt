@@ -1,0 +1,17 @@
+Response Format:
+<WorkerIdentifier>|<Day>|<ShiftId>
+<WorkerIdentifier>|<Day>|<ShiftId>
+...
+
+Example: "Ari|1|service slot 1"
+
+Rules:
+- Output a complete roster.
+- For every worker and every day, provide exactly one assigned shift id.
+- Use worker identifiers exactly as given in the instance description.
+- Day numbers must be integers, e.g., "1"; do not add prefixes or suffixes such as "day 1".
+- Use shift ids exactly as given in the instance description.
+- Shift ids may contain spaces (e.g., "service slot 1"); reproduce them verbatim, including internal spaces.
+- Total output lines = (number of workers) × (number of days); every worker-day pair must appear exactly once.
+- Do not assume any extra rostering rules beyond those stated in the instance.
+- Output only roster assignment lines in the 3-field pipe-delimited format; do not report total preference cost or any other extra text.

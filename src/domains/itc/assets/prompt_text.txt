@@ -1,0 +1,14 @@
+Response Format:
+<ActivityName>|<LocationName>|<Day>|<Day_Period>
+<ActivityName>|<LocationName>|<Day>|<Day_Period>
+...
+
+Example: "Mathematics 101|Room A|0|3"
+
+Rules:
+- Use the exact activity and location names that appear in the instance description.
+- Keep the same zero-based day and period indexing used in the instance description.
+- An activity with multiple required sessions appears on multiple lines, once per session, each with the same <ActivityName> but a different <Day>/<Day_Period> slot.
+- <Day> is a zero-based day index across the planning horizon; <Day_Period> is a zero-based timeslot within that day.
+- Total output lines = total required sessions across all activities, not total activities.
+- Output schedule lines only using the 4-field pipe-delimited format; do not output total penalty or any other extra text.

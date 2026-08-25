@@ -1,0 +1,16 @@
+In this scheduling problem, a single project consists of named activities. Each named activity has one fixed duration and one fixed renewable-resource requirement profile that applies throughout its execution.
+
+Your task is to assign a start time to every named activity so that all precedence and renewable-resource constraints are satisfied and the makespan is minimized.
+
+Rules:
+- Every named activity must be scheduled exactly once.
+- Activities are non-preemptive: once an activity starts, it runs to completion without interruption.
+- A successor activity cannot start until all of its listed predecessors have finished.
+- For every renewable resource and every time period, the total demand from all active activities must not exceed that resource's capacity.
+- The named start milestone must have start time 0.
+- The named finish milestone must have start time equal to the makespan.
+
+
+Where:
+- Each integer is the start time of that named activity.
+- Start times are non-negative integers.

@@ -1,0 +1,16 @@
+Response Format:
+ASSIGNMENTS=<count>
+<DAY_OF_MONTH>,<EmployeeName>,<ShiftTypeName>;
+<DAY_OF_MONTH>,<EmployeeName>,<ShiftTypeName>;
+...
+
+Example: "1,Teresa,Control Room Day;"
+
+Rules:
+- The output begins with exactly one header line of the literal form "ASSIGNMENTS=<count>" (no spaces around "="), followed by <count> assignment lines.
+- The number after ASSIGNMENTS= must equal the number of assignment lines that follow.
+- Each assignment line has exactly three comma-separated fields. Do not include day-of-week or any other extra field.
+- Use day-of-month numbers such as 1, 2, ..., 28. Here 1 means the 1st of the month described in the situation, 2 means the 2nd, and so on.
+- Use the exact employee names from the instance description.
+- Use the exact shift names from the instance description.
+- Output only the ASSIGNMENTS header and assignment lines; do not add any other text.

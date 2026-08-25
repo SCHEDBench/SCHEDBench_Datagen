@@ -1,0 +1,9 @@
+You are given this scheduling problem.
+Every required session must be assigned to exactly one location and exactly one slot. Different sessions of the same activity cannot share a slot. 
+Activities that rely on the same worker cannot run in the same slot. Activities that draw from the same crew cannot run in the same slot. 
+A listed blocked slot cannot be used for the corresponding activity. 
+Among schedules that satisfy those requirements, prefer the one with the lowest total penalty. 
+It is discouraged to place an activity in a location that can hold fewer people than the activity requires; each missing place adds 1 penalty point. 
+It is discouraged for an activity to be spread across fewer distinct days than requested; each missing day adds 5 penalty points.
+It is discouraged for a crew to have an isolated session on a day; each isolated session adds 2 penalty points. 
+It is discouraged for an activity to move between locations during the week; each additional location beyond the first adds 1 penalty point.

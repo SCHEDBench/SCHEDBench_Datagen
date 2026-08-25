@@ -1,0 +1,14 @@
+Response Format:
+<ActivityName>: <integer>
+<ActivityName>: <integer>
+...
+
+Example: "Project Kickoff: 0"
+
+Rules:
+- Use the exact activity names from the instance description.
+- Include every activity exactly once, including the named start milestone and named finish milestone.
+- List the activities in the same order they are introduced in the activity-definition constraints.
+- The integer after the colon is the start time of the activity. Do not prefix it with "start="; do not include "mode=" (that is the multi-mode variant's format).
+- Do not emit a "Total makespan:" line or any other summary line.
+- Output schedule lines only; do not add a makespan line or any other text.

@@ -1,0 +1,301 @@
+{
+  "situation": {
+    "intro": [
+      "There is one {problem_label} covering {n_days} days from {start_date} to {end_date}, with {employee_count} {worker_label_plural}, {contract_count} contract types, {shift_count} shift types, {skill_count} skill types, and {pattern_count} unwanted patterns.",
+      "This {theme} instance covers {n_days} days, from {start_day_reference} through {end_day_reference} of one month, for one {setting_label}.",
+      "The instance is framed as a {theme} over {n_days} days, running from {start_day_reference} to {end_day_reference} of one month.",
+      "Consider one {problem_label} in the {theme} setting: it spans {n_days} days from {start_day_reference} to {end_day_reference} of one month.",
+      "Here, one {theme} problem is defined for the period from {start_day_reference} to {end_day_reference} of one month, covering {n_days} days.",
+      "This {problem_label} is presented as a {theme} instance covering {n_days} days between {start_day_reference} and {end_day_reference} of one month.",
+      "The scheduling horizon for this {theme} instance lasts {n_days} days, from {start_day_reference} to {end_day_reference} of one month."
+    ],
+    "calendar_anchor": [
+      "",
+      "{start_day_reference} falls on a {start_weekday}.",
+      "In this month, {start_day_reference} is a {start_weekday}.",
+      "Use the calendar anchor that {start_day_reference} is a {start_weekday}.",
+      "For calendar reference, {start_day_reference} occurs on a {start_weekday}.",
+      "The weekday anchor for this instance is that {start_day_reference} is a {start_weekday}.",
+      "Calendar-wise, {start_day_reference} lands on a {start_weekday}."
+    ],
+    "counts": [
+      "",
+      "It includes {employee_count_text}, {contract_count_text}, {shift_count_text}, {skill_count_text}, and {pattern_count_text}.",
+      "The instance contains {employee_count_text}, {contract_count_text}, {shift_count_text}, {skill_count_text}, and {pattern_count_text}.",
+      "In total, the data specify {employee_count_text}, {contract_count_text}, {shift_count_text}, {skill_count_text}, and {pattern_count_text}.",
+      "The roster data define {employee_count_text}, {contract_count_text}, {shift_count_text}, {skill_count_text}, and {pattern_count_text}.",
+      "Across the instance there are {employee_count_text}, {contract_count_text}, {shift_count_text}, {skill_count_text}, and {pattern_count_text}.",
+      "This {schedule_label} must account for {employee_count_text}, {contract_count_text}, {shift_count_text}, {skill_count_text}, and {pattern_count_text}."
+    ],
+    "closing": [
+      "",
+      "The constraints below define shift timings, contract rules, coverage requirements, penalized patterns, and worker requests.",
+      "What follows specifies the shift definitions, contract restrictions, coverage rules, unwanted patterns, and personal requests.",
+      "The remaining statements describe the shift types, contract conditions, coverage requirements, penalized sequences, and worker requests.",
+      "Below, the instance details the shift setup, contract rules, staffing requirements, pattern penalties, and individual requests.",
+      "The constraints that follow govern shift definitions, contract behavior, coverage levels, unwanted sequences, and employee requests.",
+      "The rest of the instance states the shift definitions together with contract rules, staffing requirements, pattern penalties, and preference requests."
+    ]
+  },
+  "skill": [
+    "The skill type {skill_name} exists in this instance.",
+    "The skill type {skill_name} appears in this instance.",
+    "This instance includes the skill type {skill_name}.",
+    "One skill type named {skill_name} is part of the instance.",
+    "The roster data include the skill type {skill_name}.",
+    "{skill_name} is one of the skill types defined for this instance.",
+    "A skill type called {skill_name} is available in this instance."
+  ],
+  "shift_definition": {
+    "single_skill": [
+      "The {shift_name} shift (code {shift_code}) runs from {start_time} to {end_time} and requires the skill {single_skill_name}.",
+      "{shift_name} runs from {start_time} to {end_time} and requires {skill_names}.",
+      "{shift_name} is scheduled from {start_time} to {end_time} with skill {skill_names}.",
+      "Use {shift_name} from {start_time} to {end_time}; it requires {skill_names}.",
+      "{shift_name} spans {start_time} to {end_time} and needs {skill_names}.",
+      "The {shift_name} shift runs from {start_time} to {end_time} and uses {skill_names}.",
+      "{shift_name} operates from {start_time} to {end_time} and requires {skill_names}."
+    ],
+    "multi_skill": [
+      "The {shift_name} shift (code {shift_code}) runs from {start_time} to {end_time} and requires one of the following skills: {skill_names_comma}.",
+      "{shift_name} runs from {start_time} to {end_time} and can use one of {skill_names}.",
+      "{shift_name} is scheduled from {start_time} to {end_time} with one skill chosen from {skill_names}.",
+      "Use {shift_name} from {start_time} to {end_time}; it accepts one of {skill_names}.",
+      "{shift_name} spans {start_time} to {end_time} and needs one of {skill_names}.",
+      "The {shift_name} shift runs from {start_time} to {end_time} with skill options {skill_names}.",
+      "{shift_name} operates from {start_time} to {end_time} and takes one of {skill_names}."
+    ],
+    "no_skill": [
+      "The {shift_name} shift (code {shift_code}) runs from {start_time} to {end_time}.",
+      "{shift_name} runs from {start_time} to {end_time}.",
+      "{shift_name} is scheduled from {start_time} to {end_time}.",
+      "Use {shift_name} with timing {start_time} to {end_time}.",
+      "{shift_name} spans {start_time} to {end_time}.",
+      "The {shift_name} shift runs from {start_time} to {end_time}.",
+      "{shift_name} operates from {start_time} to {end_time}."
+    ]
+  },
+  "contract_intro": [
+    "Contract {contract_id} is named {contract_source_name} and uses the weekend definition {weekend_definition}.",
+    "The {contract_name} contract uses the weekend definition {weekend_definition}.",
+    "In this instance, the {contract_name} contract follows the weekend definition {weekend_definition}.",
+    "The weekend definition for the {contract_name} contract is {weekend_definition}.",
+    "This {contract_name} contract interprets weekends as {weekend_definition}.",
+    "For the {contract_name} contract, weekends are defined as {weekend_definition}.",
+    "The {contract_name} contract applies the weekend definition {weekend_definition}."
+  ],
+  "contract_patterns": [
+    "Contract {contract_source_name} references {n_patterns} unwanted pattern(s): {pattern_id_csv}.",
+    "The {contract_name} contract references {pattern_reference}.",
+    "The {contract_name} contract is associated with {pattern_reference}.",
+    "Under the {contract_name} contract, the relevant unwanted-pattern set is {pattern_reference}.",
+    "The contract {contract_name} points to {pattern_reference}.",
+    "For the {contract_name} contract, the referenced unwanted-pattern family is {pattern_reference}.",
+    "The {contract_name} contract uses {pattern_reference}."
+  ],
+  "contract_rules": {
+    "single_assignment_per_day": [
+      "{worker_label_indefinite} on the {contract_name} contract may be assigned to at most one shift per day ({status_text}).",
+      "Under the {contract_name} contract, {worker_label_indefinite_lower} can work no more than one shift on any given day ({status_text}).",
+      "The {contract_name} contract limits each {worker_label_singular} to at most one shift per day ({status_text}).",
+      "For the {contract_name} contract, no {worker_label_singular} may hold more than one daily shift assignment ({status_text})."
+    ],
+    "max_num_assignments": [
+      "{worker_label_indefinite} on the {contract_name} contract must work at most {value_assignment_text} over the planning horizon ({status_text}).",
+      "Under the {contract_name} contract, {worker_label_indefinite_lower} may receive no more than {value_assignment_text} across the full horizon ({status_text}).",
+      "The {contract_name} contract caps the total number of assignments for each {worker_label_singular} at {value} ({status_text}).",
+      "For the {contract_name} contract, each {worker_label_singular} is limited to at most {value_assignment_text} during the horizon ({status_text})."
+    ],
+    "min_num_assignments": [
+      "{worker_label_indefinite} on the {contract_name} contract must work at least {value_assignment_text} over the planning horizon ({status_text}).",
+      "Under the {contract_name} contract, {worker_label_indefinite_lower} must receive no fewer than {value_assignment_text} across the full horizon ({status_text}).",
+      "The {contract_name} contract requires each {worker_label_singular} to take at least {value_assignment_text} ({status_text}).",
+      "For the {contract_name} contract, each {worker_label_singular} must be assigned at least {value} times during the horizon ({status_text})."
+    ],
+    "max_consecutive_working_days": [
+      "{worker_label_indefinite} on the {contract_name} contract may not work more than {value_consecutive_working_day_text} ({status_text}).",
+      "Under the {contract_name} contract, no {worker_label_singular} may have a working stretch longer than {value_consecutive_day_text} ({status_text}).",
+      "The {contract_name} contract limits each {worker_label_singular} to at most {value_consecutive_working_day_text} ({status_text}).",
+      "For the {contract_name} contract, consecutive working stretches may be no longer than {value_day_text} ({status_text})."
+    ],
+    "min_consecutive_working_days": [
+      "{worker_label_indefinite} on the {contract_name} contract must work at least {value_consecutive_day_text} before taking time off ({status_text}).",
+      "Under the {contract_name} contract, any working stretch for {worker_label_indefinite_lower} must last at least {value_consecutive_day_text} ({status_text}).",
+      "The {contract_name} contract requires each working block to contain at least {value_consecutive_day_text} ({status_text}).",
+      "For the {contract_name} contract, {worker_label_indefinite_lower} must work at least {value_day_text} in a row whenever a working stretch begins ({status_text})."
+    ],
+    "max_consecutive_days_off": [
+      "{worker_label_indefinite} on the {contract_name} contract may not have more than {value_consecutive_day_off_text} ({status_text}).",
+      "Under the {contract_name} contract, no {worker_label_singular} may be off for more than {value_day_text} in a row ({status_text}).",
+      "The {contract_name} contract limits each {worker_label_singular} to at most {value_consecutive_day_off_text} ({status_text}).",
+      "For the {contract_name} contract, off-duty stretches may be no longer than {value_consecutive_day_text} ({status_text})."
+    ],
+    "min_consecutive_days_off": [
+      "{worker_label_indefinite} on the {contract_name} contract must have at least {value_consecutive_day_off_text} between working stretches ({status_text}).",
+      "Under the {contract_name} contract, any off-duty stretch for {worker_label_indefinite_lower} must last at least {value_consecutive_day_text} ({status_text}).",
+      "The {contract_name} contract requires each period off to contain at least {value_consecutive_day_text} ({status_text}).",
+      "For the {contract_name} contract, {worker_label_indefinite_lower} must receive at least {value_day_text} off in a row whenever time off begins ({status_text})."
+    ],
+    "max_consecutive_working_weekends": [
+      "{worker_label_indefinite} on the {contract_name} contract may not work more than {value_consecutive_working_weekend_text} under the weekend definition {weekend_definition} ({status_text}).",
+      "Under the {contract_name} contract, no {worker_label_singular} may accumulate more than {value_working_weekend_text} in a row, using the weekend definition {weekend_definition} ({status_text}).",
+      "The {contract_name} contract limits each {worker_label_singular} to at most {value_consecutive_working_weekend_text} under {weekend_definition} ({status_text}).",
+      "For the {contract_name} contract, a run of working weekends may be no longer than {value}, with weekends defined by {weekend_definition} ({status_text})."
+    ],
+    "min_consecutive_working_weekends": [
+      "{worker_label_indefinite} on the {contract_name} contract must work at least {value_consecutive_working_weekend_text} whenever a working-weekend stretch occurs under the weekend definition {weekend_definition} ({status_text}).",
+      "Under the {contract_name} contract, any working-weekend stretch must contain at least {value_consecutive_weekend_text}, with weekends defined by {weekend_definition} ({status_text}).",
+      "The {contract_name} contract requires each run of working weekends to last at least {value_weekend_text} under {weekend_definition} ({status_text}).",
+      "For the {contract_name} contract, if {worker_label_indefinite_lower} works weekends in sequence, that sequence must span at least {value_weekend_text} under the {weekend_definition} definition ({status_text})."
+    ],
+    "max_working_weekends_in_four_weeks": [
+      "{worker_label_indefinite} on the {contract_name} contract may work at most {value_weekend_text} in any four-week period under the weekend definition {weekend_definition} ({status_text}).",
+      "Under the {contract_name} contract, no {worker_label_singular} may work more than {value_weekend_text} within any four-week window, using the weekend definition {weekend_definition} ({status_text}).",
+      "The {contract_name} contract caps each {worker_label_singular} at {value_working_weekend_text} per four-week period under {weekend_definition} ({status_text}).",
+      "For the {contract_name} contract, at most {value_weekend_text} may be worked in any rolling four-week span, with weekends defined by {weekend_definition} ({status_text})."
+    ],
+    "complete_weekends": [
+      "{worker_label_indefinite} on the {contract_name} contract must either work all days of a weekend or none of them, where weekends are defined as {weekend_definition} ({status_text}).",
+      "Under the {contract_name} contract, weekends defined as {weekend_definition} must be worked completely or left completely free ({status_text}).",
+      "The {contract_name} contract enforces complete weekends under the {weekend_definition} definition: every weekend is either fully worked or fully free ({status_text}).",
+      "For the {contract_name} contract, a weekend under {weekend_definition} may not be partially worked; it must be entirely worked or entirely off ({status_text})."
+    ],
+    "identical_shift_types_weekend": [
+      "{worker_label_indefinite} on the {contract_name} contract must work identical shift types across all worked days of a weekend, with weekends defined as {weekend_definition} ({status_text}).",
+      "Under the {contract_name} contract, any worked weekend must use the same shift type on every worked weekend day, according to the weekend definition {weekend_definition} ({status_text}).",
+      "The {contract_name} contract requires identical shift types across a worked weekend under {weekend_definition} ({status_text}).",
+      "For the {contract_name} contract, if a weekend defined by {weekend_definition} is worked, the shift type must stay the same across its worked days ({status_text})."
+    ],
+    "no_night_shift_before_free_weekend": [
+      "{worker_label_indefinite} on the {contract_name} contract must not work a night shift immediately before a free weekend, with weekends defined as {weekend_definition} ({status_text}).",
+      "Under the {contract_name} contract, a night shift may not occur directly before a free weekend as defined by {weekend_definition} ({status_text}).",
+      "The {contract_name} contract forbids assigning a night shift immediately ahead of a free weekend under the {weekend_definition} weekend definition ({status_text}).",
+      "For the {contract_name} contract, no night shift can appear right before a free weekend when weekends are defined as {weekend_definition} ({status_text})."
+    ],
+    "two_free_days_after_night_shift": [
+      "{worker_label_indefinite} on the {contract_name} contract must have two free days after night shifts ({status_text}).",
+      "Under the {contract_name} contract, each night shift must be followed by two days off ({status_text}).",
+      "The {contract_name} contract requires two free days after any night shift ({status_text}).",
+      "For the {contract_name} contract, a night shift must be followed by a two-day off-duty period ({status_text})."
+    ],
+    "alternative_skill_category": [
+      "The alternative skill category rule is active for the {contract_name} contract ({status_text}).",
+      "Under the {contract_name} contract, the alternative skill category rule applies ({status_text}).",
+      "The {contract_name} contract includes the alternative skill category rule ({status_text}).",
+      "For the {contract_name} contract, the alternative skill category condition is in force ({status_text})."
+    ]
+  },
+  "employee": {
+    "with_skills": [
+      "{worker_display} is employed under the {contract_name} contract and has the following skill(s): {skill_names_comma}.",
+      "{worker_name} works under the {contract_name} contract and has the following {qualification_label_plural}: {skill_names}.",
+      "{worker_name} is employed on the {contract_name} contract and holds these {qualification_label_plural}: {skill_names}.",
+      "{worker_name} belongs to the {contract_name} contract and is qualified in {skill_names}.",
+      "The {contract_name} contract applies to {worker_name}, whose {qualification_label_plural} are {skill_names}.",
+      "{worker_name} follows the {contract_name} contract and carries the following {qualification_label_plural}: {skill_names}.",
+      "{worker_name} is assigned to the {contract_name} contract and has {qualification_label_plural} in {skill_names}."
+    ],
+    "without_skills": [
+      "{worker_display} is employed under the {contract_name} contract.",
+      "{worker_name} works under the {contract_name} contract.",
+      "{worker_name} is employed on the {contract_name} contract.",
+      "{worker_name} belongs to the {contract_name} contract.",
+      "The {contract_name} contract applies to {worker_name}.",
+      "{worker_name} follows the {contract_name} contract.",
+      "{worker_name} is assigned to the {contract_name} contract."
+    ]
+  },
+  "cover": {
+    "day_of_week": [
+      "On every {day_of_week}, at least {required} {worker_label_singular}(s) must be assigned to the {shift_name} shift.",
+      "On every {day_of_week}, at least {worker_count_text} must be assigned to the {shift_reference}.",
+      "Each {day_of_week} requires at least {worker_count_text} on the {shift_reference}.",
+      "For every {day_of_week}, the {shift_reference} must be staffed by at least {worker_count_text}.",
+      "At least {worker_count_text} must cover the {shift_reference} on every {day_of_week}.",
+      "Every {day_of_week}, the roster needs no fewer than {worker_count_text} on the {shift_reference}.",
+      "The minimum staffing level for the {shift_reference} on each {day_of_week} is {worker_count_text}."
+    ],
+    "day_of_week_skill": [
+      "On every {day_of_week}, at least {required} {worker_label_singular}(s) with skill {skill_name} must be assigned to the {shift_name} shift.",
+      "On every {day_of_week}, at least {worker_count_text} with skill {skill_name} must be assigned to the {shift_reference}.",
+      "Each {day_of_week} requires at least {worker_count_text} who hold skill {skill_name} on the {shift_reference}.",
+      "For every {day_of_week}, the {shift_reference} must include at least {worker_count_text} with skill {skill_name}.",
+      "At least {worker_count_text} with skill {skill_name} must cover the {shift_reference} on every {day_of_week}.",
+      "Every {day_of_week}, the roster needs no fewer than {worker_count_text} with skill {skill_name} on the {shift_reference}.",
+      "The minimum staffing level for the {shift_reference} on each {day_of_week} is {worker_count_text} possessing skill {skill_name}."
+    ],
+    "date_specific": [
+      "On {date}, at least {required} {worker_label_singular}(s) must be assigned to the {shift_name} shift.",
+      "On {date}, at least {worker_count_text} must be assigned to the {shift_reference}.",
+      "The date {date} requires at least {worker_count_text} on the {shift_reference}.",
+      "For {date}, the {shift_reference} must be staffed by at least {worker_count_text}.",
+      "At least {worker_count_text} must cover the {shift_reference} on {date}.",
+      "The roster needs no fewer than {worker_count_text} on the {shift_reference} on {date}.",
+      "The minimum staffing level for the {shift_reference} on {date} is {worker_count_text}."
+    ],
+    "date_specific_skill": [
+      "On {date}, at least {required} {worker_label_singular}(s) with skill {skill_name} must be assigned to the {shift_name} shift.",
+      "On {date}, at least {worker_count_text} with skill {skill_name} must be assigned to the {shift_reference}.",
+      "The date {date} requires at least {worker_count_text} who hold skill {skill_name} on the {shift_reference}.",
+      "For {date}, the {shift_reference} must include at least {worker_count_text} with skill {skill_name}.",
+      "At least {worker_count_text} with skill {skill_name} must cover the {shift_reference} on {date}.",
+      "The roster needs no fewer than {worker_count_text} with skill {skill_name} on the {shift_reference} on {date}.",
+      "The minimum staffing level for the {shift_reference} on {date} is {worker_count_text} possessing skill {skill_name}."
+    ],
+    "override": [
+      "If a date-specific cover requirement and a day-of-week cover requirement refer to the same calendar context, the date-specific cover requirement overrides the day-of-week cover requirement.",
+      "Whenever a date-specific and a day-of-week coverage rule apply to the same date context, the date-specific rule takes precedence.",
+      "A date-specific cover requirement overrides the matching day-of-week cover requirement whenever both refer to the same date context.",
+      "If both date-specific and day-of-week cover requirements apply to the same date context, the date-specific one is the effective requirement.",
+      "Whenever the two cover types overlap on the same date context, the date-specific cover requirement governs instead of the day-of-week one.",
+      "For any date context where both cover layers apply, the date-specific cover requirement supersedes the day-of-week cover requirement."
+    ]
+  },
+  "pattern": [
+    "The following shift sequence is unwanted (pattern {pattern_id}, weight {weight}): {sequence_nl}.",
+    "The following {pattern_label} is unwanted (pattern {pattern_id}) (weight {weight}): {sequence_nl}.",
+    "Pattern {pattern_id} is an unwanted {pattern_label} (weight {weight}): {sequence_nl}.",
+    "The instance marks this {pattern_label} as unwanted under pattern {pattern_id} (weight {weight}): {sequence_nl}.",
+    "The unwanted {pattern_label} identified as pattern {pattern_id} has weight {weight}: {sequence_nl}.",
+    "Pattern {pattern_id} defines an unwanted {pattern_label} (weight {weight}): {sequence_nl}.",
+    "This unwanted {pattern_label}, recorded as pattern {pattern_id}, is (weight {weight}): {sequence_nl}."
+  ],
+  "requests": {
+    "day_off": [
+      "{worker_display} has requested the day off on {date} (penalty weight {weight}).",
+      "{worker_name} has requested the day off on {date} (weight {weight}).",
+      "{worker_name} has asked not to work on {date} (weight {weight}).",
+      "There is a day-off request for {worker_name} on {date} (weight {weight}).",
+      "{worker_name} prefers not to be assigned on {date} (weight {weight}).",
+      "{worker_name} requests to remain off duty on {date} (weight {weight}).",
+      "A request records that {worker_name} should have {date} off (weight {weight})."
+    ],
+    "day_on": [
+      "{worker_display} has requested to work on {date} (penalty weight {weight}).",
+      "{worker_name} has requested to work on {date} (weight {weight}).",
+      "{worker_name} has asked to be scheduled on {date} (weight {weight}).",
+      "There is a day-on request for {worker_name} on {date} (weight {weight}).",
+      "{worker_name} prefers to receive an assignment on {date} (weight {weight}).",
+      "{worker_name} requests to be on duty on {date} (weight {weight}).",
+      "A request records that {worker_name} wants to work on {date} (weight {weight})."
+    ],
+    "shift_off": [
+      "{worker_display} has requested not to work the {shift_name} shift on {date} (penalty weight {weight}).",
+      "{worker_name} has requested not to work the {shift_reference} on {date} (weight {weight}).",
+      "{worker_name} has asked to avoid the {shift_reference} on {date} (weight {weight}).",
+      "There is a shift-off request for {worker_name}: no {shift_reference} on {date} (weight {weight}).",
+      "{worker_name} prefers not to be assigned to the {shift_reference} on {date} (weight {weight}).",
+      "{worker_name} requests to stay off the {shift_reference} on {date} (weight {weight}).",
+      "A request records that {worker_name} should avoid the {shift_reference} on {date} (weight {weight})."
+    ],
+    "shift_on": [
+      "{worker_display} has requested to work the {shift_name} shift on {date} (penalty weight {weight}).",
+      "{worker_name} has requested to work the {shift_reference} on {date} (weight {weight}).",
+      "{worker_name} has asked to be scheduled on the {shift_reference} on {date} (weight {weight}).",
+      "There is a shift-on request for {worker_name}: the {shift_reference} on {date} (weight {weight}).",
+      "{worker_name} prefers an assignment to the {shift_reference} on {date} (weight {weight}).",
+      "{worker_name} requests to cover the {shift_reference} on {date} (weight {weight}).",
+      "A request records that {worker_name} wants the {shift_reference} on {date} (weight {weight})."
+    ]
+  }
+}

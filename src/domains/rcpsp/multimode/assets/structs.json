@@ -1,0 +1,120 @@
+{
+  "situation": {
+    "intro": [
+      "There is one {project_label} with {real_activities} real {activity_label_plural}, {total_activities} total activities including a dummy start and dummy end activity, {resource_summary}.",
+      "In this {theme}, one {project_label} contains {real_activities} real {activity_label_plural} and {total_activities} total activities once the start and finish milestones are counted.",
+      "The instance is framed as a {theme} with one {project_label}, {real_activities} real {activity_label_plural}, and {total_activities} total activities including the start and finish milestones.",
+      "Consider a {theme} for a single {project_label}: it has {real_activities} real {activity_label_plural} and {total_activities} total activities when the start and finish milestones are included.",
+      "This single {project_label} in the {theme} setting includes {real_activities} real {activity_label_plural} and {total_activities} total activities counting the start and finish milestones.",
+      "Within this {theme}, the {project_label} features {real_activities} real {activity_label_plural} and {total_activities} total activities after the start and finish milestones are added."
+    ],
+    "renewable_resources": [
+      "",
+      "Its renewable {renewable_resource_label_plural} are {renewable_resource_names}.",
+      "The project uses the following renewable {renewable_resource_label_plural}: {renewable_resource_names}.",
+      "The available renewable {renewable_resource_label_plural} in this instance are {renewable_resource_names}.",
+      "The renewable {renewable_resource_label_plural} named in the instance are {renewable_resource_names}.",
+      "The instance draws on these renewable {renewable_resource_label_plural}: {renewable_resource_names}."
+    ],
+    "nonrenewable_resources": [
+      "",
+      "Its nonrenewable {nonrenewable_resource_label_plural} are {nonrenewable_resource_names}.",
+      "The project has the following nonrenewable {nonrenewable_resource_label_plural}: {nonrenewable_resource_names}.",
+      "The available nonrenewable {nonrenewable_resource_label_plural} in this instance are {nonrenewable_resource_names}.",
+      "The nonrenewable {nonrenewable_resource_label_plural} named in the instance are {nonrenewable_resource_names}.",
+      "The instance is also governed by these nonrenewable {nonrenewable_resource_label_plural}: {nonrenewable_resource_names}."
+    ],
+    "closing": [
+      "",
+      "Activities may be executed in different modes, and each listed mode determines the activity's duration, its renewable-resource demands while active, and its nonrenewable-resource consumption for the overall project.",
+      "The mode definitions below state the duration of each activity option together with its renewable-resource usage while active and its nonrenewable-resource consumption for the project.",
+      "For each activity, the listed modes define alternative durations, renewable-resource demands during execution, and nonrenewable-resource consumptions that count against the project-wide limits.",
+      "The constraints below specify the renewable-resource capacities, the nonrenewable-resource availabilities, the mode-specific duration and resource data for every activity, and the required precedence relations.",
+      "What follows fully defines the renewable-resource capacities, the project-wide nonrenewable-resource availabilities, the mode data for each activity, and the precedence relations that govern the project."
+    ],
+    "mode_demand_convention": [
+      "",
+      "Mode descriptions list only nonzero renewable demands and nonzero nonrenewable consumptions, so any omitted resource for a given mode should be interpreted as having value 0.",
+      "For every mode, only nonzero renewable demands and nonzero nonrenewable consumptions are stated explicitly; any unlisted resource has value 0 in that mode.",
+      "When a mode description omits a renewable or nonrenewable resource, that omitted resource has value 0 for the mode; only nonzero values are written out.",
+      "The mode statements include only nonzero renewable demands and nonzero nonrenewable consumptions, so any resource not listed for a mode is used or consumed at level 0.",
+      "Only nonzero renewable demands and nonzero nonrenewable consumptions appear in the mode descriptions; any resource not mentioned for a mode should be read as 0."
+    ]
+  },
+  "renewable_capacity": [
+    "{resource_capitalized} has capacity {capacity_int}.",
+    "{resource} has capacity for {capacity_text} in every time period.",
+    "At any time period, {resource} can supply up to {capacity_text}.",
+    "In each time period, the available capacity of {resource} is {capacity_text}.",
+    "{resource} is limited to {capacity_text} during every time period.",
+    "Each time period offers {capacity_text} from {resource}.",
+    "For every time period, {resource} can furnish at most {capacity_text}.",
+    "Throughout the schedule, {resource} contributes no more than {capacity_text} per time period.",
+    "The per-period capacity of {resource} is {capacity_text}.",
+    "{resource} supplies at most {capacity_text} in any time period."
+  ],
+  "nonrenewable_capacity": [
+    "{resource_capitalized} has capacity {capacity_int}.",
+    "{resource} has a project-wide availability of {capacity_text}.",
+    "Across the full project, no more than {capacity_text} of {resource} may be consumed.",
+    "The total available amount of {resource} over the entire project is {capacity_text}.",
+    "Project-wide consumption of {resource} is limited to {capacity_text}.",
+    "Throughout the entire project, at most {capacity_text} of {resource} can be used.",
+    "{resource} is capped at {capacity_text} for the project overall.",
+    "The project may consume no more than {capacity_text} of {resource} in total.",
+    "Over the whole project horizon, {resource} is available at a total level of {capacity_text}.",
+    "The overall project allowance for {resource} is {capacity_text}."
+  ],
+  "mode_selection": [
+    "Exactly one mode must be selected for {activity_lower}.",
+    "{activity} must be assigned exactly one mode.",
+    "Choose exactly one mode for {activity}.",
+    "One and only one mode may be used for {activity}.",
+    "{activity} can be executed in exactly one of its listed modes.",
+    "Exactly one listed mode must be chosen for {activity}.",
+    "{activity} must use exactly one execution mode.",
+    "A single mode must be selected for {activity}.",
+    "For {activity}, exactly one mode is allowed to be chosen.",
+    "{activity} must be carried out in exactly one mode."
+  ],
+  "mode_definition": [
+    "In mode {mode}, {activity_lower} has duration {duration_int} and requires {demand_text_plain} while active.",
+    "When {activity} uses mode {mode}, it runs for {duration_phrase}, {renewable_clause}, and {nonrenewable_clause}.",
+    "Under mode {mode}, {activity} lasts {duration_phrase}, {renewable_clause}, and {nonrenewable_clause}.",
+    "In mode {mode}, {activity} lasts {duration_phrase}, {renewable_clause}, and {nonrenewable_clause}.",
+    "Mode {mode} lets {activity} run for {duration_phrase}; in that mode it {renewable_clause} and {nonrenewable_clause}.",
+    "If mode {mode} is chosen for {activity}, the activity lasts {duration_phrase}, {renewable_clause}, and {nonrenewable_clause}.",
+    "{activity} runs for {duration_phrase} in mode {mode}; in that mode it {renewable_clause} and {nonrenewable_clause}.",
+    "Choosing mode {mode} for {activity} means that it lasts {duration_phrase}, {renewable_clause}, and {nonrenewable_clause}.",
+    "With mode {mode}, {activity} runs for {duration_phrase}, {renewable_clause}, and {nonrenewable_clause}.",
+    "If {activity} is carried out in mode {mode}, it lasts {duration_phrase}, {renewable_clause}, and {nonrenewable_clause}.",
+    "Mode {mode} for {activity} gives a duration of {duration_phrase}; it also means the activity {renewable_clause} and {nonrenewable_clause}.",
+    "For {activity}, selecting mode {mode} gives duration {duration_phrase}; in that case it {renewable_clause} and {nonrenewable_clause}."
+  ],
+  "precedence": {
+    "single": [
+      "{predecessor} must finish before {successor_lower} can start.",
+      "{successor} cannot start until {predecessor} has finished.",
+      "{successor} may start only after {predecessor} is complete.",
+      "{predecessor} has to finish before {successor} begins.",
+      "{predecessor} must be completed before {successor} starts.",
+      "Completion of {predecessor} is required before {successor} can begin.",
+      "{successor} is allowed to start only once {predecessor} has finished.",
+      "Before {successor} can start, {predecessor} must have finished.",
+      "{successor} must wait until {predecessor} has finished before starting.",
+      "The start of {successor} requires prior completion of {predecessor}."
+    ],
+    "multi": [
+      "{predecessor} must finish before {successor_lower} can start.",
+      "{successor_list} can start only after {predecessor} has finished.",
+      "Each of {successor_list} may start only after {predecessor} is complete.",
+      "{predecessor} has to finish before any of {successor_list} can begin.",
+      "Completion of {predecessor} is required before {successor_list} can start.",
+      "None of {successor_list} may start until {predecessor} has finished.",
+      "Before {successor_list} can start, {predecessor} must have been completed.",
+      "{predecessor} must be completed before any activity in {successor_list} starts.",
+      "Each activity in {successor_list} must wait until {predecessor} has finished before starting.",
+      "The start of every activity in {successor_list} requires prior completion of {predecessor}."
+    ]
+  }
+}
