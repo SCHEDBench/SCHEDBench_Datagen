@@ -6,9 +6,16 @@
 [![Dataset](https://img.shields.io/badge/🤗%20Hugging%20Face-Dataset-yellow.svg)](https://huggingface.co/datasets/SCHEDBench/SCHEDBench)
 [![License](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
+
+
+### SCHEDBench: A Benchmark for Evaluating LLM Constraint Faithfulness in Natural-Language Combinatorial Scheduling
+
+
 Generator for the SCHEDBench scheduling-benchmark
-dataset variants (v1 plain, v2 constraint-shuffle, v3A themed, v3B paraphrased,
-v4 full-variation).
+dataset variants (v1 plain, v2 constraint-shuffle, v3A themed, v3B paraphrased, v4 full-variation). SCHEDBench is a natural-language benchmark for evaluating combinatorial scheduling constraint faithfulness. Grounded in canonical scheduling instances, SCHEDBench assesses whether large language models (LLMs) can generate feasible, and optimal schedules. 
+
+
+**To Appear in the Proceedings of the The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026)**
 
 
 ## Install
