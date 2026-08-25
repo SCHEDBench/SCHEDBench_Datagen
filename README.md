@@ -1,5 +1,11 @@
 # SCHEDBench Dataset Generator
 
+[![arXiv](https://img.shields.io/badge/arXiv-2608.00991-b31b1b.svg)](https://arxiv.org/abs/2608.00991)
+[![version](https://img.shields.io/badge/version-1.0-blue.svg)](https://github.com/SCHEDBench/SCHEDBench_Datagen)
+[![GitHub](https://img.shields.io/badge/GitHub-Code-black.svg?logo=github)](https://github.com/SCHEDBench/SCHEDBench_Datagen)
+[![Dataset](https://img.shields.io/badge/🤗%20Hugging%20Face-Dataset-yellow.svg)](https://huggingface.co/datasets/SCHEDBench/SCHEDBench)
+[![License](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 Generator for the SCHEDBench scheduling-benchmark
 dataset variants (v1 plain, v2 constraint-shuffle, v3A themed, v3B paraphrased,
 v4 full-variation).
